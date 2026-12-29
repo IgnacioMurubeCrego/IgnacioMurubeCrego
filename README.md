@@ -3,6 +3,7 @@
 **Computer engineer moving into finance and business controlling** · Madrid, Spain
 
 I'm taking a Master in Management (Corporate Finance) at Universidad Nebrija, after working as a Platform Engineer at **NTT Data** on a corporate and investment banking project for **BBVA**. I like using data and automation to make financial and business processes simpler.
+
 ---
 
 ## 📂 Featured projects
