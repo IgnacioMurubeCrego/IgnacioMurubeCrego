@@ -18,6 +18,7 @@ Personal project that automates the recording of my investment transactions, bui
 
 ### White wine quality: ETL and data analysis
 University project on a public Kaggle dataset, identifying year-on-year differences in white wine production quality.
+
 ---
 
 ## 🚀 What I work with
